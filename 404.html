@@ -1,0 +1,6 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Antenna</title>
+<script>
+// 휴대폰에서 주소가 소문자로 바뀌어 들어온 경우(/ai-antenna/...) 대문자 원래 주소로 보낸다. 그 밖엔 정리본 모음으로.
+var p = location.pathname, m = p.match(/^\/ai-antenna(\/.*)?$/i);
+location.replace("https://imyoung-man.github.io/AI-ANTENNA" + (m ? (m[1] || "/") : "/"));
+</script></head><body style="font-family:sans-serif;padding:24px"><a href="https://imyoung-man.github.io/AI-ANTENNA/">AI Antenna 정리본 모음으로 이동</a></body></html>
